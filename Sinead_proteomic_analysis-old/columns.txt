@@ -1,0 +1,609 @@
+📂 Columns from: Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+  - Checked
+  - Protein FDR Confidence: Combined
+  - Master
+  - Accession
+  - Description
+  - Exp. q-value: Combined
+  - Contaminant
+  - Sum PEP Score
+  - Coverage [%]
+  - # Peptides
+  - # PSMs
+  - # Unique Peptides
+  - # AAs
+  - MW [kDa]
+  - calc. pI
+  - Score Sequest HT: A5 Sequest HT
+  - # Peptides (by Search Engine): A5 Sequest HT
+  - Biological Process
+  - Cellular Component
+  - Molecular Function
+  - Pfam IDs
+  - Entrez Gene ID
+  - Ensembl Gene ID
+  - Gene Symbol
+  - Gene ID
+  - WikiPathways
+  - Reactome Pathways
+  - # Protein Pathway Groups
+  - # Razor Peptides
+  - Abundance Ratio: (Contra, AAV24) / (Contra, AAV12)
+  - Abundance Ratio: (Ipsi, AAV24) / (Ipsi, AAV12)
+  - Abundance Ratio P-Value: (Contra, AAV24) / (Contra, AAV12)
+  - Abundance Ratio P-Value: (Ipsi, AAV24) / (Ipsi, AAV12)
+  - Abundance Ratio Adj. P-Value: (Contra, AAV24) / (Contra, AAV12)
+  - Abundance Ratio Adj. P-Value: (Ipsi, AAV24) / (Ipsi, AAV12)
+  - Abundances (Grouped): Contra, AAV12
+  - Abundances (Grouped): Contra, AAV24
+  - Abundances (Grouped): Ipsi, AAV12
+  - Abundances (Grouped): Ipsi, AAV24
+  - Abundances (Grouped) CV [%]: Contra, AAV12
+  - Abundances (Grouped) CV [%]: Contra, AAV24
+  - Abundances (Grouped) CV [%]: Ipsi, AAV12
+  - Abundances (Grouped) CV [%]: Ipsi, AAV24
+  - Abundances (Scaled): F4: Sample, Contra, AAV12
+  - Abundances (Scaled): F6: Sample, Contra, AAV12
+  - Abundances (Scaled): F8: Sample, Contra, AAV12
+  - Abundances (Scaled): F10: Sample, Contra, AAV12
+  - Abundances (Scaled): F11: Sample, Contra, AAV12
+  - Abundances (Scaled): F1: Sample, Contra, AAV24
+  - Abundances (Scaled): F13: Sample, Contra, AAV24
+  - Abundances (Scaled): F15: Sample, Contra, AAV24
+  - Abundances (Scaled): F17: Sample, Contra, AAV24
+  - Abundances (Scaled): F19: Sample, Contra, AAV24
+  - Abundances (Scaled): F2: Sample, Ipsi, AAV12
+  - Abundances (Scaled): F3: Sample, Ipsi, AAV12
+  - Abundances (Scaled): F5: Sample, Ipsi, AAV12
+  - Abundances (Scaled): F7: Sample, Ipsi, AAV12
+  - Abundances (Scaled): F9: Sample, Ipsi, AAV12
+  - Abundances (Scaled): F12: Sample, Ipsi, AAV24
+  - Abundances (Scaled): F14: Sample, Ipsi, AAV24
+  - Abundances (Scaled): F16: Sample, Ipsi, AAV24
+  - Abundances (Scaled): F18: Sample, Ipsi, AAV24
+  - Abundances (Scaled): F20: Sample, Ipsi, AAV24
+  - Abundances (Normalized): F4: Sample, Contra, AAV12
+  - Abundances (Normalized): F6: Sample, Contra, AAV12
+  - Abundances (Normalized): F8: Sample, Contra, AAV12
+  - Abundances (Normalized): F10: Sample, Contra, AAV12
+  - Abundances (Normalized): F11: Sample, Contra, AAV12
+  - Abundances (Normalized): F1: Sample, Contra, AAV24
+  - Abundances (Normalized): F13: Sample, Contra, AAV24
+  - Abundances (Normalized): F15: Sample, Contra, AAV24
+  - Abundances (Normalized): F17: Sample, Contra, AAV24
+  - Abundances (Normalized): F19: Sample, Contra, AAV24
+  - Abundances (Normalized): F2: Sample, Ipsi, AAV12
+  - Abundances (Normalized): F3: Sample, Ipsi, AAV12
+  - Abundances (Normalized): F5: Sample, Ipsi, AAV12
+  - Abundances (Normalized): F7: Sample, Ipsi, AAV12
+  - Abundances (Normalized): F9: Sample, Ipsi, AAV12
+  - Abundances (Normalized): F12: Sample, Ipsi, AAV24
+  - Abundances (Normalized): F14: Sample, Ipsi, AAV24
+  - Abundances (Normalized): F16: Sample, Ipsi, AAV24
+  - Abundances (Normalized): F18: Sample, Ipsi, AAV24
+  - Abundances (Normalized): F20: Sample, Ipsi, AAV24
+  - Found in Sample: F4: Sample, Contra, AAV12
+  - Found in Sample: F6: Sample, Contra, AAV12
+  - Found in Sample: F8: Sample, Contra, AAV12
+  - Found in Sample: F10: Sample, Contra, AAV12
+  - Found in Sample: F11: Sample, Contra, AAV12
+  - Found in Sample: F1: Sample, Contra, AAV24
+  - Found in Sample: F13: Sample, Contra, AAV24
+  - Found in Sample: F15: Sample, Contra, AAV24
+  - Found in Sample: F17: Sample, Contra, AAV24
+  - Found in Sample: F19: Sample, Contra, AAV24
+  - Found in Sample: F2: Sample, Ipsi, AAV12
+  - Found in Sample: F3: Sample, Ipsi, AAV12
+  - Found in Sample: F5: Sample, Ipsi, AAV12
+  - Found in Sample: F7: Sample, Ipsi, AAV12
+  - Found in Sample: F9: Sample, Ipsi, AAV12
+  - Found in Sample: F12: Sample, Ipsi, AAV24
+  - Found in Sample: F14: Sample, Ipsi, AAV24
+  - Found in Sample: F16: Sample, Ipsi, AAV24
+  - Found in Sample: F18: Sample, Ipsi, AAV24
+  - Found in Sample: F20: Sample, Ipsi, AAV24
+  - # Protein Groups
+  - Modifications
+
+📂 Columns from: Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV4_contra_abundances.xlsx
+  - Checked
+  - Protein FDR Confidence: Combined
+  - Master
+  - Accession
+  - Description
+  - Exp. q-value: Combined
+  - Contaminant
+  - Sum PEP Score
+  - Coverage [%]
+  - # Peptides
+  - # PSMs
+  - # Unique Peptides
+  - # AAs
+  - MW [kDa]
+  - calc. pI
+  - Score Sequest HT: A5 Sequest HT
+  - # Peptides (by Search Engine): A5 Sequest HT
+  - Biological Process
+  - Cellular Component
+  - Molecular Function
+  - Pfam IDs
+  - Entrez Gene ID
+  - Ensembl Gene ID
+  - Gene Symbol
+  - Gene ID
+  - Reactome Pathways
+  - WikiPathways
+  - # Protein Pathway Groups
+  - # Razor Peptides
+  - Abundance Ratio: (24 weeks) / (4 weeks)
+  - Abundance Ratio Adj. P-Value: (24 weeks) / (4 weeks)
+  - Abundances (Grouped): 4 weeks
+  - Abundances (Grouped): 24 weeks
+  - Abundances (Grouped) CV [%]: 4 weeks
+  - Abundances (Grouped) CV [%]: 24 weeks
+  - Abundances (Scaled): F2: Sample, 4 weeks, BR1
+  - Abundances (Scaled): F3: Sample, 4 weeks, BR2
+  - Abundances (Scaled): F4: Sample, 4 weeks, BR3
+  - Abundances (Scaled): F5: Sample, 4 weeks, BR4
+  - Abundances (Scaled): F6: Sample, 4 weeks, BR5
+  - Abundances (Scaled): F1: Sample, 24 weeks, BR1
+  - Abundances (Scaled): F7: Sample, 24 weeks, BR2
+  - Abundances (Scaled): F8: Sample, 24 weeks, BR3
+  - Abundances (Scaled): F9: Sample, 24 weeks, BR4
+  - Abundances (Scaled): F10: Sample, 24 weeks, BR5
+  - Abundances (Normalized): F2: Sample, 4 weeks, BR1
+  - Abundances (Normalized): F3: Sample, 4 weeks, BR2
+  - Abundances (Normalized): F4: Sample, 4 weeks, BR3
+  - Abundances (Normalized): F5: Sample, 4 weeks, BR4
+  - Abundances (Normalized): F6: Sample, 4 weeks, BR5
+  - Abundances (Normalized): F1: Sample, 24 weeks, BR1
+  - Abundances (Normalized): F7: Sample, 24 weeks, BR2
+  - Abundances (Normalized): F8: Sample, 24 weeks, BR3
+  - Abundances (Normalized): F9: Sample, 24 weeks, BR4
+  - Abundances (Normalized): F10: Sample, 24 weeks, BR5
+  - Found in Sample: F2: Sample, 4 weeks, BR1
+  - Found in Sample: F3: Sample, 4 weeks, BR2
+  - Found in Sample: F4: Sample, 4 weeks, BR3
+  - Found in Sample: F5: Sample, 4 weeks, BR4
+  - Found in Sample: F6: Sample, 4 weeks, BR5
+  - Found in Sample: F1: Sample, 24 weeks, BR1
+  - Found in Sample: F7: Sample, 24 weeks, BR2
+  - Found in Sample: F8: Sample, 24 weeks, BR3
+  - Found in Sample: F9: Sample, 24 weeks, BR4
+  - Found in Sample: F10: Sample, 24 weeks, BR5
+  - # Protein Groups
+  - Modifications
+  - LOG2FC
+
+📂 Columns from: Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+  - Checked
+  - Protein FDR Confidence: Combined
+  - Master
+  - Accession
+  - Description
+  - Exp. q-value: Combined
+  - Contaminant
+  - Sum PEP Score
+  - Coverage [%]
+  - # Peptides
+  - # PSMs
+  - # Unique Peptides
+  - # AAs
+  - MW [kDa]
+  - calc. pI
+  - Score Sequest HT: A5 Sequest HT
+  - # Peptides (by Search Engine): A5 Sequest HT
+  - Biological Process
+  - Cellular Component
+  - Molecular Function
+  - Pfam IDs
+  - Entrez Gene ID
+  - Ensembl Gene ID
+  - Gene Symbol
+  - Gene ID
+  - Reactome Pathways
+  - WikiPathways
+  - # Protein Pathway Groups
+  - # Razor Peptides
+  - Abundance Ratio: (Contra, PBS, 4 weeks) / (Contra, Naive, 4 weeks)
+  - Abundance Ratio: (Contra, PBS, 12 weeks) / (Contra, Naive, 12 weeks)
+  - Abundance Ratio: (Ipsi, PBS, 4 weeks) / (Ipsi, Naive, 4 weeks)
+  - Abundance Ratio: (Ipsi, PBS, 12 weeks) / (Ipsi, Naive, 12 weeks)
+  - Abundance Ratio P-Value: (Contra, PBS, 4 weeks) / (Contra, Naive, 4 weeks)
+  - Abundance Ratio P-Value: (Contra, PBS, 12 weeks) / (Contra, Naive, 12 weeks)
+  - Abundance Ratio P-Value: (Ipsi, PBS, 4 weeks) / (Ipsi, Naive, 4 weeks)
+  - Abundance Ratio P-Value: (Ipsi, PBS, 12 weeks) / (Ipsi, Naive, 12 weeks)
+  - Abundance Ratio Adj. P-Value: (Contra, PBS, 4 weeks) / (Contra, Naive, 4 weeks)
+  - Abundance Ratio Adj. P-Value: (Contra, PBS, 12 weeks) / (Contra, Naive, 12 weeks)
+  - Abundance Ratio Adj. P-Value: (Ipsi, PBS, 4 weeks) / (Ipsi, Naive, 4 weeks)
+  - Abundance Ratio Adj. P-Value: (Ipsi, PBS, 12 weeks) / (Ipsi, Naive, 12 weeks)
+  - Abundances (Grouped): Contra, Naive, 4 weeks
+  - Abundances (Grouped): Contra, Naive, 12 weeks
+  - Abundances (Grouped): Contra, PBS, 4 weeks
+  - Abundances (Grouped): Contra, PBS, 12 weeks
+  - Abundances (Grouped): Ipsi, Naive, 4 weeks
+  - Abundances (Grouped): Ipsi, Naive, 12 weeks
+  - Abundances (Grouped): Ipsi, PBS, 4 weeks
+  - Abundances (Grouped): Ipsi, PBS, 12 weeks
+  - Abundances (Grouped) CV [%]: Contra, Naive, 4 weeks
+  - Abundances (Grouped) CV [%]: Contra, Naive, 12 weeks
+  - Abundances (Grouped) CV [%]: Contra, PBS, 4 weeks
+  - Abundances (Grouped) CV [%]: Contra, PBS, 12 weeks
+  - Abundances (Grouped) CV [%]: Ipsi, Naive, 4 weeks
+  - Abundances (Grouped) CV [%]: Ipsi, Naive, 12 weeks
+  - Abundances (Grouped) CV [%]: Ipsi, PBS, 4 weeks
+  - Abundances (Grouped) CV [%]: Ipsi, PBS, 12 weeks
+  - Abundances (Scaled): F3: Sample, Contra, BR1, Naive, 4 weeks
+  - Abundances (Scaled): F5: Sample, Contra, BR2, Naive, 4 weeks
+  - Abundances (Scaled): F7: Sample, Contra, BR3, Naive, 4 weeks
+  - Abundances (Scaled): F9: Sample, Contra, BR4, Naive, 4 weeks
+  - Abundances (Scaled): F1: Sample, Contra, BR1, Naive, 12 weeks
+  - Abundances (Scaled): F11: Sample, Contra, BR2, Naive, 12 weeks
+  - Abundances (Scaled): F13: Sample, Contra, BR3, Naive, 12 weeks
+  - Abundances (Scaled): F15: Sample, Contra, BR4, Naive, 12 weeks
+  - Abundances (Scaled): F19: Sample, Contra, BR1, PBS, 4 weeks
+  - Abundances (Scaled): F21: Sample, Contra, BR2, PBS, 4 weeks
+  - Abundances (Scaled): F23: Sample, Contra, BR3, PBS, 4 weeks
+  - Abundances (Scaled): F25: Sample, Contra, BR4, PBS, 4 weeks
+  - Abundances (Scaled): F17: Sample, Contra, BR1, PBS, 12 weeks
+  - Abundances (Scaled): F27: Sample, Contra, BR2, PBS, 12 weeks
+  - Abundances (Scaled): F29: Sample, Contra, BR3, PBS, 12 weeks
+  - Abundances (Scaled): F31: Sample, Contra, BR4, PBS, 12 weeks
+  - Abundances (Scaled): F2: Sample, Ipsi, BR1, Naive, 4 weeks
+  - Abundances (Scaled): F4: Sample, Ipsi, BR2, Naive, 4 weeks
+  - Abundances (Scaled): F6: Sample, Ipsi, BR3, Naive, 4 weeks
+  - Abundances (Scaled): F8: Sample, Ipsi, BR4, Naive, 4 weeks
+  - Abundances (Scaled): F10: Sample, Ipsi, BR1, Naive, 12 weeks
+  - Abundances (Scaled): F12: Sample, Ipsi, BR2, Naive, 12 weeks
+  - Abundances (Scaled): F14: Sample, Ipsi, BR3, Naive, 12 weeks
+  - Abundances (Scaled): F16: Sample, Ipsi, BR4, Naive, 12 weeks
+  - Abundances (Scaled): F18: Sample, Ipsi, BR1, PBS, 4 weeks
+  - Abundances (Scaled): F20: Sample, Ipsi, BR2, PBS, 4 weeks
+  - Abundances (Scaled): F22: Sample, Ipsi, BR3, PBS, 4 weeks
+  - Abundances (Scaled): F24: Sample, Ipsi, BR4, PBS, 4 weeks
+  - Abundances (Scaled): F26: Sample, Ipsi, BR1, PBS, 12 weeks
+  - Abundances (Scaled): F28: Sample, Ipsi, BR2, PBS, 12 weeks
+  - Abundances (Scaled): F30: Sample, Ipsi, BR3, PBS, 12 weeks
+  - Abundances (Scaled): F32: Sample, Ipsi, BR4, PBS, 12 weeks
+  - Abundances (Normalized): F3: Sample, Contra, BR1, Naive, 4 weeks
+  - Abundances (Normalized): F5: Sample, Contra, BR2, Naive, 4 weeks
+  - Abundances (Normalized): F7: Sample, Contra, BR3, Naive, 4 weeks
+  - Abundances (Normalized): F9: Sample, Contra, BR4, Naive, 4 weeks
+  - Abundances (Normalized): F1: Sample, Contra, BR1, Naive, 12 weeks
+  - Abundances (Normalized): F11: Sample, Contra, BR2, Naive, 12 weeks
+  - Abundances (Normalized): F13: Sample, Contra, BR3, Naive, 12 weeks
+  - Abundances (Normalized): F15: Sample, Contra, BR4, Naive, 12 weeks
+  - Abundances (Normalized): F19: Sample, Contra, BR1, PBS, 4 weeks
+  - Abundances (Normalized): F21: Sample, Contra, BR2, PBS, 4 weeks
+  - Abundances (Normalized): F23: Sample, Contra, BR3, PBS, 4 weeks
+  - Abundances (Normalized): F25: Sample, Contra, BR4, PBS, 4 weeks
+  - Abundances (Normalized): F17: Sample, Contra, BR1, PBS, 12 weeks
+  - Abundances (Normalized): F27: Sample, Contra, BR2, PBS, 12 weeks
+  - Abundances (Normalized): F29: Sample, Contra, BR3, PBS, 12 weeks
+  - Abundances (Normalized): F31: Sample, Contra, BR4, PBS, 12 weeks
+  - Abundances (Normalized): F2: Sample, Ipsi, BR1, Naive, 4 weeks
+  - Abundances (Normalized): F4: Sample, Ipsi, BR2, Naive, 4 weeks
+  - Abundances (Normalized): F6: Sample, Ipsi, BR3, Naive, 4 weeks
+  - Abundances (Normalized): F8: Sample, Ipsi, BR4, Naive, 4 weeks
+  - Abundances (Normalized): F10: Sample, Ipsi, BR1, Naive, 12 weeks
+  - Abundances (Normalized): F12: Sample, Ipsi, BR2, Naive, 12 weeks
+  - Abundances (Normalized): F14: Sample, Ipsi, BR3, Naive, 12 weeks
+  - Abundances (Normalized): F16: Sample, Ipsi, BR4, Naive, 12 weeks
+  - Abundances (Normalized): F18: Sample, Ipsi, BR1, PBS, 4 weeks
+  - Abundances (Normalized): F20: Sample, Ipsi, BR2, PBS, 4 weeks
+  - Abundances (Normalized): F22: Sample, Ipsi, BR3, PBS, 4 weeks
+  - Abundances (Normalized): F24: Sample, Ipsi, BR4, PBS, 4 weeks
+  - Abundances (Normalized): F26: Sample, Ipsi, BR1, PBS, 12 weeks
+  - Abundances (Normalized): F28: Sample, Ipsi, BR2, PBS, 12 weeks
+  - Abundances (Normalized): F30: Sample, Ipsi, BR3, PBS, 12 weeks
+  - Abundances (Normalized): F32: Sample, Ipsi, BR4, PBS, 12 weeks
+  - Found in Sample: F3: Sample, Contra, BR1, Naive, 4 weeks
+  - Found in Sample: F5: Sample, Contra, BR2, Naive, 4 weeks
+  - Found in Sample: F7: Sample, Contra, BR3, Naive, 4 weeks
+  - Found in Sample: F9: Sample, Contra, BR4, Naive, 4 weeks
+  - Found in Sample: F1: Sample, Contra, BR1, Naive, 12 weeks
+  - Found in Sample: F11: Sample, Contra, BR2, Naive, 12 weeks
+  - Found in Sample: F13: Sample, Contra, BR3, Naive, 12 weeks
+  - Found in Sample: F15: Sample, Contra, BR4, Naive, 12 weeks
+  - Found in Sample: F19: Sample, Contra, BR1, PBS, 4 weeks
+  - Found in Sample: F21: Sample, Contra, BR2, PBS, 4 weeks
+  - Found in Sample: F23: Sample, Contra, BR3, PBS, 4 weeks
+  - Found in Sample: F25: Sample, Contra, BR4, PBS, 4 weeks
+  - Found in Sample: F17: Sample, Contra, BR1, PBS, 12 weeks
+  - Found in Sample: F27: Sample, Contra, BR2, PBS, 12 weeks
+  - Found in Sample: F29: Sample, Contra, BR3, PBS, 12 weeks
+  - Found in Sample: F31: Sample, Contra, BR4, PBS, 12 weeks
+  - Found in Sample: F2: Sample, Ipsi, BR1, Naive, 4 weeks
+  - Found in Sample: F4: Sample, Ipsi, BR2, Naive, 4 weeks
+  - Found in Sample: F6: Sample, Ipsi, BR3, Naive, 4 weeks
+  - Found in Sample: F8: Sample, Ipsi, BR4, Naive, 4 weeks
+  - Found in Sample: F10: Sample, Ipsi, BR1, Naive, 12 weeks
+  - Found in Sample: F12: Sample, Ipsi, BR2, Naive, 12 weeks
+  - Found in Sample: F14: Sample, Ipsi, BR3, Naive, 12 weeks
+  - Found in Sample: F16: Sample, Ipsi, BR4, Naive, 12 weeks
+  - Found in Sample: F18: Sample, Ipsi, BR1, PBS, 4 weeks
+  - Found in Sample: F20: Sample, Ipsi, BR2, PBS, 4 weeks
+  - Found in Sample: F22: Sample, Ipsi, BR3, PBS, 4 weeks
+  - Found in Sample: F24: Sample, Ipsi, BR4, PBS, 4 weeks
+  - Found in Sample: F26: Sample, Ipsi, BR1, PBS, 12 weeks
+  - Found in Sample: F28: Sample, Ipsi, BR2, PBS, 12 weeks
+  - Found in Sample: F30: Sample, Ipsi, BR3, PBS, 12 weeks
+  - Found in Sample: F32: Sample, Ipsi, BR4, PBS, 12 weeks
+  - # Protein Groups
+  - Modifications
+
+📂 Columns from: Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+  - Checked
+  - Protein FDR Confidence: Combined
+  - Master
+  - Accession
+  - Description
+  - Exp. q-value: Combined
+  - Contaminant
+  - Sum PEP Score
+  - Coverage [%]
+  - # Peptides
+  - # PSMs
+  - # Unique Peptides
+  - # AAs
+  - MW [kDa]
+  - calc. pI
+  - Score Sequest HT: A5 Sequest HT
+  - # Peptides (by Search Engine): A5 Sequest HT
+  - Biological Process
+  - Cellular Component
+  - Molecular Function
+  - Pfam IDs
+  - Entrez Gene ID
+  - Ensembl Gene ID
+  - Gene Symbol
+  - Gene ID
+  - Reactome Pathways
+  - WikiPathways
+  - # Protein Pathway Groups
+  - # Razor Peptides
+  - Abundance Ratio: (AAV-a-Syn, 12 weeks) / (AAV-a-Syn, 4 weeks)
+  - Abundance Ratio: (AAV-a-Syn, 4 weeks) / (Naive, 4 weeks)
+  - Abundance Ratio: (AAV-a-Syn, 12 weeks) / (Naive, 12 weeks)
+  - Abundance Ratio: (AAV-a-Syn, 4 weeks) / (PBS, 4 weeks)
+  - Abundance Ratio: (AAV-a-Syn, 12 weeks) / (PBS, 12 weeks)
+  - Abundance Ratio P-Value: (AAV-a-Syn, 12 weeks) / (AAV-a-Syn, 4 weeks)
+  - Abundance Ratio P-Value: (AAV-a-Syn, 4 weeks) / (Naive, 4 weeks)
+  - Abundance Ratio P-Value: (AAV-a-Syn, 12 weeks) / (Naive, 12 weeks)
+  - Abundance Ratio P-Value: (AAV-a-Syn, 4 weeks) / (PBS, 4 weeks)
+  - Abundance Ratio P-Value: (AAV-a-Syn, 12 weeks) / (PBS, 12 weeks)
+  - Abundance Ratio Adj. P-Value: (AAV-a-Syn, 12 weeks) / (AAV-a-Syn, 4 weeks)
+  - Abundance Ratio Adj. P-Value: (AAV-a-Syn, 4 weeks) / (Naive, 4 weeks)
+  - Abundance Ratio Adj. P-Value: (AAV-a-Syn, 12 weeks) / (Naive, 12 weeks)
+  - Abundance Ratio Adj. P-Value: (AAV-a-Syn, 4 weeks) / (PBS, 4 weeks)
+  - Abundance Ratio Adj. P-Value: (AAV-a-Syn, 12 weeks) / (PBS, 12 weeks)
+  - Abundances (Grouped): AAV-a-Syn, 4 weeks
+  - Abundances (Grouped): AAV-a-Syn, 12 weeks
+  - Abundances (Grouped): Naive, 4 weeks
+  - Abundances (Grouped): Naive, 12 weeks
+  - Abundances (Grouped): PBS, 4 weeks
+  - Abundances (Grouped): PBS, 12 weeks
+  - Abundances (Grouped) CV [%]: AAV-a-Syn, 4 weeks
+  - Abundances (Grouped) CV [%]: AAV-a-Syn, 12 weeks
+  - Abundances (Grouped) CV [%]: Naive, 4 weeks
+  - Abundances (Grouped) CV [%]: Naive, 12 weeks
+  - Abundances (Grouped) CV [%]: PBS, 4 weeks
+  - Abundances (Grouped) CV [%]: PBS, 12 weeks
+  - Abundances (Scaled): F3: Sample, BR1, AAV-a-Syn, 4 weeks
+  - Abundances (Scaled): F4: Sample, BR2, AAV-a-Syn, 4 weeks
+  - Abundances (Scaled): F5: Sample, BR3, AAV-a-Syn, 4 weeks
+  - Abundances (Scaled): F6: Sample, BR4, AAV-a-Syn, 4 weeks
+  - Abundances (Scaled): F7: Sample, BR5, AAV-a-Syn, 4 weeks
+  - Abundances (Scaled): F2: Sample, BR1, AAV-a-Syn, 12 weeks
+  - Abundances (Scaled): F8: Sample, BR2, AAV-a-Syn, 12 weeks
+  - Abundances (Scaled): F9: Sample, BR3, AAV-a-Syn, 12 weeks
+  - Abundances (Scaled): F10: Sample, BR4, AAV-a-Syn, 12 weeks
+  - Abundances (Scaled): F11: Sample, BR5, AAV-a-Syn, 12 weeks
+  - Abundances (Scaled): F12: Sample, BR1, Naive, 4 weeks
+  - Abundances (Scaled): F13: Sample, BR2, Naive, 4 weeks
+  - Abundances (Scaled): F14: Sample, BR3, Naive, 4 weeks
+  - Abundances (Scaled): F15: Sample, BR4, Naive, 4 weeks
+  - Abundances (Scaled): F16: Sample, BR1, Naive, 4 weeks
+  - Abundances (Scaled): F17: Sample, BR2, Naive, 12 weeks
+  - Abundances (Scaled): F18: Sample, BR3, Naive, 12 weeks
+  - Abundances (Scaled): F19: Sample, BR4, Naive, 12 weeks
+  - Abundances (Scaled): F21: Sample, BR2, PBS, 4 weeks
+  - Abundances (Scaled): F22: Sample, BR3, PBS, 4 weeks
+  - Abundances (Scaled): F23: Sample, BR4, PBS, 4 weeks
+  - Abundances (Scaled): F1: Sample, BR1, PBS, 12 weeks
+  - Abundances (Scaled): F20: Sample, BR1, PBS, 12 weeks
+  - Abundances (Scaled): F24: Sample, BR2, PBS, 12 weeks
+  - Abundances (Scaled): F25: Sample, BR3, PBS, 12 weeks
+  - Abundances (Scaled): F26: Sample, BR4, PBS, 12 weeks
+  - Abundances (Normalized): F3: Sample, BR1, AAV-a-Syn, 4 weeks
+  - Abundances (Normalized): F4: Sample, BR2, AAV-a-Syn, 4 weeks
+  - Abundances (Normalized): F5: Sample, BR3, AAV-a-Syn, 4 weeks
+  - Abundances (Normalized): F6: Sample, BR4, AAV-a-Syn, 4 weeks
+  - Abundances (Normalized): F7: Sample, BR5, AAV-a-Syn, 4 weeks
+  - Abundances (Normalized): F2: Sample, BR1, AAV-a-Syn, 12 weeks
+  - Abundances (Normalized): F8: Sample, BR2, AAV-a-Syn, 12 weeks
+  - Abundances (Normalized): F9: Sample, BR3, AAV-a-Syn, 12 weeks
+  - Abundances (Normalized): F10: Sample, BR4, AAV-a-Syn, 12 weeks
+  - Abundances (Normalized): F11: Sample, BR5, AAV-a-Syn, 12 weeks
+  - Abundances (Normalized): F12: Sample, BR1, Naive, 4 weeks
+  - Abundances (Normalized): F13: Sample, BR2, Naive, 4 weeks
+  - Abundances (Normalized): F14: Sample, BR3, Naive, 4 weeks
+  - Abundances (Normalized): F15: Sample, BR4, Naive, 4 weeks
+  - Abundances (Normalized): F16: Sample, BR1, Naive, 12 weeks
+  - Abundances (Normalized): F17: Sample, BR2, Naive, 12 weeks
+  - Abundances (Normalized): F18: Sample, BR3, Naive, 12 weeks
+  - Abundances (Normalized): F19: Sample, BR4, Naive, 12 weeks
+  - Abundances (Normalized): F20: Sample, BR1, PBS, 4 weeks
+  - Abundances (Normalized): F21: Sample, BR2, PBS, 4 weeks
+  - Abundances (Normalized): F22: Sample, BR3, PBS, 4 weeks
+  - Abundances (Normalized): F23: Sample, BR4, PBS, 4 weeks
+  - Abundances (Normalized): F1: Sample, BR1, PBS, 12 weeks
+  - Abundances (Normalized): F24: Sample, BR2, PBS, 12 weeks
+  - Abundances (Normalized): F25: Sample, BR3, PBS, 12 weeks
+  - Abundances (Normalized): F26: Sample, BR4, PBS, 12 weeks
+  - Found in Sample: F3: Sample, BR1, AAV-a-Syn, 4 weeks
+  - Found in Sample: F4: Sample, BR2, AAV-a-Syn, 4 weeks
+  - Found in Sample: F5: Sample, BR3, AAV-a-Syn, 4 weeks
+  - Found in Sample: F6: Sample, BR4, AAV-a-Syn, 4 weeks
+  - Found in Sample: F7: Sample, BR5, AAV-a-Syn, 4 weeks
+  - Found in Sample: F2: Sample, BR1, AAV-a-Syn, 12 weeks
+  - Found in Sample: F8: Sample, BR2, AAV-a-Syn, 12 weeks
+  - Found in Sample: F9: Sample, BR3, AAV-a-Syn, 12 weeks
+  - Found in Sample: F10: Sample, BR4, AAV-a-Syn, 12 weeks
+  - Found in Sample: F11: Sample, BR5, AAV-a-Syn, 12 weeks
+  - Found in Sample: F12: Sample, BR1, Naive, 4 weeks
+  - Found in Sample: F13: Sample, BR2, Naive, 4 weeks
+  - Found in Sample: F14: Sample, BR3, Naive, 4 weeks
+  - Found in Sample: F15: Sample, BR4, Naive, 4 weeks
+  - Found in Sample: F16: Sample, BR1, Naive, 4 weeks
+  - Found in Sample: F17: Sample, BR2, Naive, 12 weeks
+  - Found in Sample: F18: Sample, BR3, Naive, 12 weeks
+  - Found in Sample: F19: Sample, BR4, Naive, 12 weeks
+  - Found in Sample: F21: Sample, BR2, PBS, 4 weeks
+  - Found in Sample: F22: Sample, BR3, PBS, 4 weeks
+  - Found in Sample: F23: Sample, BR4, PBS, 4 weeks
+  - Found in Sample: F1: Sample, BR1, PBS, 12 weeks
+  - Found in Sample: F20: Sample, BR1, PBS, 12 weeks
+  - Found in Sample: F24: Sample, BR2, PBS, 12 weeks
+  - Found in Sample: F25: Sample, BR3, PBS, 12 weeks
+  - Found in Sample: F26: Sample, BR4, PBS, 12 weeks
+  - # Protein Groups
+  - Modifications
+
+📂 Columns from: Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+  - Checked
+  - Protein FDR Confidence: Combined
+  - Master
+  - Accession
+  - Description
+  - Exp. q-value: Combined
+  - Contaminant
+  - Sum PEP Score
+  - Coverage [%]
+  - # Peptides
+  - # PSMs
+  - # Unique Peptides
+  - # AAs
+  - MW [kDa]
+  - calc. pI
+  - Score Sequest HT: A5 Sequest HT
+  - # Peptides (by Search Engine): A5 Sequest HT
+  - Biological Process
+  - Cellular Component
+  - Molecular Function
+  - Pfam IDs
+  - Entrez Gene ID
+  - Ensembl Gene ID
+  - Gene Symbol
+  - Gene ID
+  - Reactome Pathways
+  - WikiPathways
+  - # Protein Pathway Groups
+  - # Razor Peptides
+  - Abundance Ratio: (AAV-a-Syn, 12 weeks) / (AAV-a-Syn, 4 weeks)
+  - Abundance Ratio: (AAV-a-Syn, 4 weeks) / (Naive, 4 weeks)
+  - Abundance Ratio: (AAV-a-Syn, 12 weeks) / (Naive, 12 weeks)
+  - Abundance Ratio: (AAV-a-Syn, 4 weeks) / (PBS, 4 weeks)
+  - Abundance Ratio: (AAV-a-Syn, 12 weeks) / (PBS, 12 weeks)
+  - Abundance Ratio P-Value: (AAV-a-Syn, 12 weeks) / (AAV-a-Syn, 4 weeks)
+  - Abundance Ratio P-Value: (AAV-a-Syn, 4 weeks) / (Naive, 4 weeks)
+  - Abundance Ratio P-Value: (AAV-a-Syn, 12 weeks) / (Naive, 12 weeks)
+  - Abundance Ratio P-Value: (AAV-a-Syn, 4 weeks) / (PBS, 4 weeks)
+  - Abundance Ratio P-Value: (AAV-a-Syn, 12 weeks) / (PBS, 12 weeks)
+  - Abundance Ratio Adj. P-Value: (AAV-a-Syn, 12 weeks) / (AAV-a-Syn, 4 weeks)
+  - Abundance Ratio Adj. P-Value: (AAV-a-Syn, 4 weeks) / (Naive, 4 weeks)
+  - Abundance Ratio Adj. P-Value: (AAV-a-Syn, 12 weeks) / (Naive, 12 weeks)
+  - Abundance Ratio Adj. P-Value: (AAV-a-Syn, 4 weeks) / (PBS, 4 weeks)
+  - Abundance Ratio Adj. P-Value: (AAV-a-Syn, 12 weeks) / (PBS, 12 weeks)
+  - Abundances (Grouped): AAV-a-Syn, 4 weeks
+  - Abundances (Grouped): AAV-a-Syn, 12 weeks
+  - Abundances (Grouped): Naive, 4 weeks
+  - Abundances (Grouped): Naive, 12 weeks
+  - Abundances (Grouped): PBS, 4 weeks
+  - Abundances (Grouped): PBS, 12 weeks
+  - Abundances (Grouped) CV [%]: AAV-a-Syn, 4 weeks
+  - Abundances (Grouped) CV [%]: AAV-a-Syn, 12 weeks
+  - Abundances (Grouped) CV [%]: Naive, 4 weeks
+  - Abundances (Grouped) CV [%]: Naive, 12 weeks
+  - Abundances (Grouped) CV [%]: PBS, 4 weeks
+  - Abundances (Grouped) CV [%]: PBS, 12 weeks
+  - Abundances (Scaled): F3: Sample, BR1, AAV-a-Syn, 4 weeks
+  - Abundances (Scaled): F4: Sample, BR2, AAV-a-Syn, 4 weeks
+  - Abundances (Scaled): F5: Sample, BR3, AAV-a-Syn, 4 weeks
+  - Abundances (Scaled): F6: Sample, BR4, AAV-a-Syn, 4 weeks
+  - Abundances (Scaled): F7: Sample, BR5, AAV-a-Syn, 4 weeks
+  - Abundances (Scaled): F2: Sample, BR1, AAV-a-Syn, 12 weeks
+  - Abundances (Scaled): F8: Sample, BR2, AAV-a-Syn, 12 weeks
+  - Abundances (Scaled): F9: Sample, BR3, AAV-a-Syn, 12 weeks
+  - Abundances (Scaled): F10: Sample, BR4, AAV-a-Syn, 12 weeks
+  - Abundances (Scaled): F11: Sample, BR5, AAV-a-Syn, 12 weeks
+  - Abundances (Scaled): F12: Sample, BR1, Naive, 4 weeks
+  - Abundances (Scaled): F13: Sample, BR2, Naive, 4 weeks
+  - Abundances (Scaled): F14: Sample, BR3, Naive, 4 weeks
+  - Abundances (Scaled): F15: Sample, BR4, Naive, 4 weeks
+  - Abundances (Scaled): F16: Sample, BR1, Naive, 4 weeks
+  - Abundances (Scaled): F17: Sample, BR2, Naive, 12 weeks
+  - Abundances (Scaled): F18: Sample, BR3, Naive, 12 weeks
+  - Abundances (Scaled): F19: Sample, BR4, Naive, 12 weeks
+  - Abundances (Scaled): F21: Sample, BR2, PBS, 4 weeks
+  - Abundances (Scaled): F22: Sample, BR3, PBS, 4 weeks
+  - Abundances (Scaled): F23: Sample, BR4, PBS, 4 weeks
+  - Abundances (Scaled): F1: Sample, BR1, PBS, 12 weeks
+  - Abundances (Scaled): F20: Sample, BR1, PBS, 12 weeks
+  - Abundances (Scaled): F24: Sample, BR2, PBS, 12 weeks
+  - Abundances (Scaled): F25: Sample, BR3, PBS, 12 weeks
+  - Abundances (Scaled): F26: Sample, BR4, PBS, 12 weeks
+  - Abundances (Normalized): F3: Sample, BR1, AAV-a-Syn, 4 weeks
+  - Abundances (Normalized): F4: Sample, BR2, AAV-a-Syn, 4 weeks
+  - Abundances (Normalized): F5: Sample, BR3, AAV-a-Syn, 4 weeks
+  - Abundances (Normalized): F6: Sample, BR4, AAV-a-Syn, 4 weeks
+  - Abundances (Normalized): F7: Sample, BR5, AAV-a-Syn, 4 weeks
+  - Abundances (Normalized): F2: Sample, BR1, AAV-a-Syn, 12 weeks
+  - Abundances (Normalized): F8: Sample, BR2, AAV-a-Syn, 12 weeks
+  - Abundances (Normalized): F9: Sample, BR3, AAV-a-Syn, 12 weeks
+  - Abundances (Normalized): F10: Sample, BR4, AAV-a-Syn, 12 weeks
+  - Abundances (Normalized): F11: Sample, BR5, AAV-a-Syn, 12 weeks
+  - Abundances (Normalized): F12: Sample, BR1, Naive, 4 weeks
+  - Abundances (Normalized): F13: Sample, BR2, Naive, 4 weeks
+  - Abundances (Normalized): F14: Sample, BR3, Naive, 4 weeks
+  - Abundances (Normalized): F15: Sample, BR4, Naive, 4 weeks
+  - Abundances (Normalized): F16: Sample, BR1, Naive, 12 weeks
+  - Abundances (Normalized): F17: Sample, BR2, Naive, 12 weeks
+  - Abundances (Normalized): F18: Sample, BR3, Naive, 12 weeks
+  - Abundances (Normalized): F19: Sample, BR4, Naive, 12 weeks
+  - Abundances (Normalized): F20: Sample, BR1, PBS, 4 weeks
+  - Abundances (Normalized): F21: Sample, BR2, PBS, 4 weeks
+  - Abundances (Normalized): F22: Sample, BR3, PBS, 4 weeks
+  - Abundances (Normalized): F23: Sample, BR4, PBS, 4 weeks
+  - Abundances (Normalized): F1: Sample, BR1, PBS, 12 weeks
+  - Abundances (Normalized): F24: Sample, BR2, PBS, 12 weeks
+  - Abundances (Normalized): F25: Sample, BR3, PBS, 12 weeks
+  - Abundances (Normalized): F26: Sample, BR4, PBS, 12 weeks
+  - Found in Sample: F3: Sample, BR1, AAV-a-Syn, 4 weeks
+  - Found in Sample: F4: Sample, BR2, AAV-a-Syn, 4 weeks
+  - Found in Sample: F5: Sample, BR3, AAV-a-Syn, 4 weeks
+  - Found in Sample: F6: Sample, BR4, AAV-a-Syn, 4 weeks
+  - Found in Sample: F7: Sample, BR5, AAV-a-Syn, 4 weeks
+  - Found in Sample: F2: Sample, BR1, AAV-a-Syn, 12 weeks
+  - Found in Sample: F8: Sample, BR2, AAV-a-Syn, 12 weeks
+  - Found in Sample: F9: Sample, BR3, AAV-a-Syn, 12 weeks
+  - Found in Sample: F10: Sample, BR4, AAV-a-Syn, 12 weeks
+  - Found in Sample: F11: Sample, BR5, AAV-a-Syn, 12 weeks
+  - Found in Sample: F12: Sample, BR1, Naive, 4 weeks
+  - Found in Sample: F13: Sample, BR2, Naive, 4 weeks
+  - Found in Sample: F14: Sample, BR3, Naive, 4 weeks
+  - Found in Sample: F15: Sample, BR4, Naive, 4 weeks
+  - Found in Sample: F16: Sample, BR1, Naive, 4 weeks
+  - Found in Sample: F17: Sample, BR2, Naive, 12 weeks
+  - Found in Sample: F18: Sample, BR3, Naive, 12 weeks
+  - Found in Sample: F19: Sample, BR4, Naive, 12 weeks
+  - Found in Sample: F21: Sample, BR2, PBS, 4 weeks
+  - Found in Sample: F22: Sample, BR3, PBS, 4 weeks
+  - Found in Sample: F23: Sample, BR4, PBS, 4 weeks
+  - Found in Sample: F1: Sample, BR1, PBS, 12 weeks
+  - Found in Sample: F20: Sample, BR1, PBS, 12 weeks
+  - Found in Sample: F24: Sample, BR2, PBS, 12 weeks
+  - Found in Sample: F25: Sample, BR3, PBS, 12 weeks
+  - Found in Sample: F26: Sample, BR4, PBS, 12 weeks
+  - # Protein Groups
+  - Modifications

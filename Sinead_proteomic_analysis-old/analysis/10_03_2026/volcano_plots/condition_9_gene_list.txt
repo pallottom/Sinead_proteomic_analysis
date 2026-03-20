@@ -1,0 +1,20 @@
+Upregulated Genes:
+=================
+D3Z2X2
+Q812F8
+Q8BMG7
+Q8C0D0
+Q8R105
+Q8R2M2
+Q9Z2I0
+
+Downregulated Genes:
+===================
+A2ASQ1
+O54951
+O54962
+O70400
+P53986
+Q5DTY9
+Q8BRF7
+Q9D4H1

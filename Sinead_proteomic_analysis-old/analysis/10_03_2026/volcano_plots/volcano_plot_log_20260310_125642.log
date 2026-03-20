@@ -1,0 +1,393 @@
+2026-03-10 12:56:42,780 - INFO - ======================================================================
+2026-03-10 12:56:42,780 - INFO - Volcano Plot Generation Script Started
+2026-03-10 12:56:42,781 - INFO - ======================================================================
+2026-03-10 12:56:42,781 - INFO - Run log file: volcano_plots\volcano_plot_log_20260310_125642.log
+2026-03-10 12:56:42,781 - INFO - Summary log file: volcano_plots\volcano_log.txt
+2026-03-10 12:56:42,781 - INFO - Scanning folder: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026
+2026-03-10 12:56:42,782 - INFO - Found 13 CSV files to process
+2026-03-10 12:56:42,782 - INFO - 
+======================================================================
+2026-03-10 12:56:42,783 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_1.csv
+2026-03-10 12:56:42,783 - INFO - ======================================================================
+2026-03-10 12:56:42,795 - INFO - Successfully read CSV file
+2026-03-10 12:56:42,796 - INFO - Data shape: 2108 rows x 12 columns
+2026-03-10 12:56:42,796 - INFO - Automatically detected gene column: 'Accession'
+2026-03-10 12:56:42,796 - INFO - All required columns found: ['p_value', 'Log2FoldChange']
+2026-03-10 12:56:42,797 - INFO - Calculated -log10(p-value)
+2026-03-10 12:56:42,802 - INFO - Gene categorization complete
+2026-03-10 12:56:43,643 - INFO - Volcano plot created successfully
+2026-03-10 12:56:44,288 - INFO - Plot saved: volcano_plots/condition_1_volcano_plot.png
+2026-03-10 12:56:44,293 - INFO - Gene list saved: volcano_plots/condition_1_gene_list.txt
+2026-03-10 12:56:44,294 - INFO - 
+Summary Statistics:
+2026-03-10 12:56:44,294 - INFO -   Total genes: 2108
+2026-03-10 12:56:44,294 - INFO -   Upregulated genes: 278 (13.2%)
+2026-03-10 12:56:44,294 - INFO -   Downregulated genes: 88 (4.2%)
+2026-03-10 12:56:44,295 - INFO -   Not significant: 1742 (82.6%)
+2026-03-10 12:56:44,295 - INFO - 
+Fold Change Statistics:
+2026-03-10 12:56:44,295 - INFO -   Mean Log2FC: 0.291
+2026-03-10 12:56:44,296 - INFO -   Median Log2FC: 0.043
+2026-03-10 12:56:44,296 - INFO -   Min Log2FC: -6.448
+2026-03-10 12:56:44,296 - INFO -   Max Log2FC: 8.583
+2026-03-10 12:56:44,298 - INFO - 
+P-value Statistics:
+2026-03-10 12:56:44,298 - INFO -   Mean -log10(p): 1.641
+2026-03-10 12:56:44,299 - INFO -   Median -log10(p): 0.745
+2026-03-10 12:56:44,299 - INFO -   Max -log10(p): 10.922
+2026-03-10 12:56:44,316 - INFO - 
+======================================================================
+2026-03-10 12:56:44,316 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_10.csv
+2026-03-10 12:56:44,316 - INFO - ======================================================================
+2026-03-10 12:56:44,328 - INFO - Successfully read CSV file
+2026-03-10 12:56:44,328 - INFO - Data shape: 2164 rows x 12 columns
+2026-03-10 12:56:44,328 - INFO - Automatically detected gene column: 'Accession'
+2026-03-10 12:56:44,329 - INFO - All required columns found: ['p_value', 'Log2FoldChange']
+2026-03-10 12:56:44,330 - INFO - Calculated -log10(p-value)
+2026-03-10 12:56:44,334 - INFO - Gene categorization complete
+2026-03-10 12:56:44,634 - INFO - Volcano plot created successfully
+2026-03-10 12:56:45,321 - INFO - Plot saved: volcano_plots/condition_10_volcano_plot.png
+2026-03-10 12:56:45,325 - INFO - Gene list saved: volcano_plots/condition_10_gene_list.txt
+2026-03-10 12:56:45,325 - INFO - 
+Summary Statistics:
+2026-03-10 12:56:45,325 - INFO -   Total genes: 2164
+2026-03-10 12:56:45,326 - INFO -   Upregulated genes: 106 (4.9%)
+2026-03-10 12:56:45,327 - INFO -   Downregulated genes: 226 (10.4%)
+2026-03-10 12:56:45,327 - INFO -   Not significant: 1832 (84.7%)
+2026-03-10 12:56:45,327 - INFO - 
+Fold Change Statistics:
+2026-03-10 12:56:45,328 - INFO -   Mean Log2FC: -0.133
+2026-03-10 12:56:45,328 - INFO -   Median Log2FC: -0.049
+2026-03-10 12:56:45,329 - INFO -   Min Log2FC: -9.115
+2026-03-10 12:56:45,329 - INFO -   Max Log2FC: 9.416
+2026-03-10 12:56:45,330 - INFO - 
+P-value Statistics:
+2026-03-10 12:56:45,330 - INFO -   Mean -log10(p): 1.770
+2026-03-10 12:56:45,332 - INFO -   Median -log10(p): 1.078
+2026-03-10 12:56:45,332 - INFO -   Max -log10(p): 10.468
+2026-03-10 12:56:45,336 - INFO - 
+======================================================================
+2026-03-10 12:56:45,336 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_11.csv
+2026-03-10 12:56:45,336 - INFO - ======================================================================
+2026-03-10 12:56:45,349 - INFO - Successfully read CSV file
+2026-03-10 12:56:45,350 - INFO - Data shape: 2101 rows x 12 columns
+2026-03-10 12:56:45,350 - INFO - Automatically detected gene column: 'Accession'
+2026-03-10 12:56:45,350 - INFO - All required columns found: ['p_value', 'Log2FoldChange']
+2026-03-10 12:56:45,351 - INFO - Calculated -log10(p-value)
+2026-03-10 12:56:45,357 - INFO - Gene categorization complete
+2026-03-10 12:56:45,760 - INFO - Volcano plot created successfully
+2026-03-10 12:56:46,365 - INFO - Plot saved: volcano_plots/condition_11_volcano_plot.png
+2026-03-10 12:56:46,369 - INFO - Gene list saved: volcano_plots/condition_11_gene_list.txt
+2026-03-10 12:56:46,370 - INFO - 
+Summary Statistics:
+2026-03-10 12:56:46,370 - INFO -   Total genes: 2101
+2026-03-10 12:56:46,370 - INFO -   Upregulated genes: 8 (0.4%)
+2026-03-10 12:56:46,370 - INFO -   Downregulated genes: 16 (0.8%)
+2026-03-10 12:56:46,370 - INFO -   Not significant: 2077 (98.9%)
+2026-03-10 12:56:46,371 - INFO - 
+Fold Change Statistics:
+2026-03-10 12:56:46,371 - INFO -   Mean Log2FC: -0.029
+2026-03-10 12:56:46,372 - INFO -   Median Log2FC: -0.002
+2026-03-10 12:56:46,372 - INFO -   Min Log2FC: -5.540
+2026-03-10 12:56:46,372 - INFO -   Max Log2FC: 5.175
+2026-03-10 12:56:46,372 - INFO - 
+P-value Statistics:
+2026-03-10 12:56:46,372 - INFO -   Mean -log10(p): 0.814
+2026-03-10 12:56:46,373 - INFO -   Median -log10(p): 0.672
+2026-03-10 12:56:46,373 - INFO -   Max -log10(p): 8.382
+2026-03-10 12:56:46,376 - INFO - 
+======================================================================
+2026-03-10 12:56:46,376 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_12.csv
+2026-03-10 12:56:46,376 - INFO - ======================================================================
+2026-03-10 12:56:46,518 - INFO - Successfully read CSV file
+2026-03-10 12:56:46,518 - INFO - Data shape: 2162 rows x 12 columns
+2026-03-10 12:56:46,518 - INFO - Automatically detected gene column: 'Accession'
+2026-03-10 12:56:46,518 - INFO - All required columns found: ['p_value', 'Log2FoldChange']
+2026-03-10 12:56:46,520 - INFO - Calculated -log10(p-value)
+2026-03-10 12:56:46,525 - INFO - Gene categorization complete
+2026-03-10 12:56:46,979 - INFO - Volcano plot created successfully
+2026-03-10 12:56:47,742 - INFO - Plot saved: volcano_plots/condition_12_volcano_plot.png
+2026-03-10 12:56:47,747 - INFO - Gene list saved: volcano_plots/condition_12_gene_list.txt
+2026-03-10 12:56:47,748 - INFO - 
+Summary Statistics:
+2026-03-10 12:56:47,748 - INFO -   Total genes: 2162
+2026-03-10 12:56:47,748 - INFO -   Upregulated genes: 115 (5.3%)
+2026-03-10 12:56:47,749 - INFO -   Downregulated genes: 219 (10.1%)
+2026-03-10 12:56:47,749 - INFO -   Not significant: 1828 (84.6%)
+2026-03-10 12:56:47,749 - INFO - 
+Fold Change Statistics:
+2026-03-10 12:56:47,750 - INFO -   Mean Log2FC: -0.153
+2026-03-10 12:56:47,751 - INFO -   Median Log2FC: -0.063
+2026-03-10 12:56:47,751 - INFO -   Min Log2FC: -9.138
+2026-03-10 12:56:47,752 - INFO -   Max Log2FC: 9.200
+2026-03-10 12:56:47,752 - INFO - 
+P-value Statistics:
+2026-03-10 12:56:47,753 - INFO -   Mean -log10(p): 1.609
+2026-03-10 12:56:47,754 - INFO -   Median -log10(p): 0.804
+2026-03-10 12:56:47,754 - INFO -   Max -log10(p): 10.017
+2026-03-10 12:56:47,756 - INFO - 
+======================================================================
+2026-03-10 12:56:47,758 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_2.csv
+2026-03-10 12:56:47,758 - INFO - ======================================================================
+2026-03-10 12:56:47,901 - INFO - Successfully read CSV file
+2026-03-10 12:56:47,902 - INFO - Data shape: 2080 rows x 12 columns
+2026-03-10 12:56:47,902 - INFO - Automatically detected gene column: 'Accession'
+2026-03-10 12:56:47,903 - INFO - All required columns found: ['p_value', 'Log2FoldChange']
+2026-03-10 12:56:47,903 - INFO - Calculated -log10(p-value)
+2026-03-10 12:56:47,908 - INFO - Gene categorization complete
+2026-03-10 12:56:48,262 - INFO - Volcano plot created successfully
+2026-03-10 12:56:48,809 - INFO - Plot saved: volcano_plots/condition_2_volcano_plot.png
+2026-03-10 12:56:48,814 - INFO - Gene list saved: volcano_plots/condition_2_gene_list.txt
+2026-03-10 12:56:48,815 - INFO - 
+Summary Statistics:
+2026-03-10 12:56:48,815 - INFO -   Total genes: 2080
+2026-03-10 12:56:48,815 - INFO -   Upregulated genes: 8 (0.4%)
+2026-03-10 12:56:48,816 - INFO -   Downregulated genes: 2 (0.1%)
+2026-03-10 12:56:48,816 - INFO -   Not significant: 2070 (99.5%)
+2026-03-10 12:56:48,816 - INFO - 
+Fold Change Statistics:
+2026-03-10 12:56:48,816 - INFO -   Mean Log2FC: -0.004
+2026-03-10 12:56:48,818 - INFO -   Median Log2FC: -0.014
+2026-03-10 12:56:48,818 - INFO -   Min Log2FC: -1.750
+2026-03-10 12:56:48,818 - INFO -   Max Log2FC: 3.461
+2026-03-10 12:56:48,818 - INFO - 
+P-value Statistics:
+2026-03-10 12:56:48,818 - INFO -   Mean -log10(p): 0.500
+2026-03-10 12:56:48,819 - INFO -   Median -log10(p): 0.299
+2026-03-10 12:56:48,819 - INFO -   Max -log10(p): 9.156
+2026-03-10 12:56:48,822 - INFO - 
+======================================================================
+2026-03-10 12:56:48,822 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_3.csv
+2026-03-10 12:56:48,823 - INFO - ======================================================================
+2026-03-10 12:56:48,950 - INFO - Successfully read CSV file
+2026-03-10 12:56:48,950 - INFO - Data shape: 2128 rows x 12 columns
+2026-03-10 12:56:48,951 - INFO - Automatically detected gene column: 'Accession'
+2026-03-10 12:56:48,951 - INFO - All required columns found: ['p_value', 'Log2FoldChange']
+2026-03-10 12:56:48,952 - INFO - Calculated -log10(p-value)
+2026-03-10 12:56:48,957 - INFO - Gene categorization complete
+2026-03-10 12:56:49,332 - INFO - Volcano plot created successfully
+2026-03-10 12:56:50,238 - INFO - Plot saved: volcano_plots/condition_3_volcano_plot.png
+2026-03-10 12:56:50,247 - INFO - Gene list saved: volcano_plots/condition_3_gene_list.txt
+2026-03-10 12:56:50,247 - INFO - 
+Summary Statistics:
+2026-03-10 12:56:50,247 - INFO -   Total genes: 2128
+2026-03-10 12:56:50,248 - INFO -   Upregulated genes: 30 (1.4%)
+2026-03-10 12:56:50,248 - INFO -   Downregulated genes: 12 (0.6%)
+2026-03-10 12:56:50,248 - INFO -   Not significant: 2086 (98.0%)
+2026-03-10 12:56:50,249 - INFO - 
+Fold Change Statistics:
+2026-03-10 12:56:50,249 - INFO -   Mean Log2FC: 0.062
+2026-03-10 12:56:50,251 - INFO -   Median Log2FC: -0.000
+2026-03-10 12:56:50,251 - INFO -   Min Log2FC: -4.414
+2026-03-10 12:56:50,252 - INFO -   Max Log2FC: 4.330
+2026-03-10 12:56:50,252 - INFO - 
+P-value Statistics:
+2026-03-10 12:56:50,252 - INFO -   Mean -log10(p): 0.850
+2026-03-10 12:56:50,253 - INFO -   Median -log10(p): 0.645
+2026-03-10 12:56:50,254 - INFO -   Max -log10(p): 7.517
+2026-03-10 12:56:50,258 - INFO - 
+======================================================================
+2026-03-10 12:56:50,258 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_4.csv
+2026-03-10 12:56:50,258 - INFO - ======================================================================
+2026-03-10 12:56:50,473 - INFO - Successfully read CSV file
+2026-03-10 12:56:50,474 - INFO - Data shape: 2337 rows x 12 columns
+2026-03-10 12:56:50,475 - INFO - Automatically detected gene column: 'Accession'
+2026-03-10 12:56:50,475 - INFO - All required columns found: ['p_value', 'Log2FoldChange']
+2026-03-10 12:56:50,476 - INFO - Calculated -log10(p-value)
+2026-03-10 12:56:50,481 - INFO - Gene categorization complete
+2026-03-10 12:56:50,891 - INFO - Volcano plot created successfully
+2026-03-10 12:56:51,525 - INFO - Plot saved: volcano_plots/condition_4_volcano_plot.png
+2026-03-10 12:56:51,531 - INFO - Gene list saved: volcano_plots/condition_4_gene_list.txt
+2026-03-10 12:56:51,531 - INFO - 
+Summary Statistics:
+2026-03-10 12:56:51,531 - INFO -   Total genes: 2337
+2026-03-10 12:56:51,532 - INFO -   Upregulated genes: 6 (0.3%)
+2026-03-10 12:56:51,532 - INFO -   Downregulated genes: 5 (0.2%)
+2026-03-10 12:56:51,532 - INFO -   Not significant: 2326 (99.5%)
+2026-03-10 12:56:51,532 - INFO - 
+Fold Change Statistics:
+2026-03-10 12:56:51,534 - INFO -   Mean Log2FC: 0.021
+2026-03-10 12:56:51,535 - INFO -   Median Log2FC: 0.019
+2026-03-10 12:56:51,535 - INFO -   Min Log2FC: -4.197
+2026-03-10 12:56:51,536 - INFO -   Max Log2FC: 6.420
+2026-03-10 12:56:51,536 - INFO - 
+P-value Statistics:
+2026-03-10 12:56:51,537 - INFO -   Mean -log10(p): 0.525
+2026-03-10 12:56:51,537 - INFO -   Median -log10(p): 0.361
+2026-03-10 12:56:51,538 - INFO -   Max -log10(p): 6.440
+2026-03-10 12:56:51,540 - INFO - 
+======================================================================
+2026-03-10 12:56:51,541 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_5.csv
+2026-03-10 12:56:51,541 - INFO - ======================================================================
+2026-03-10 12:56:51,673 - INFO - Successfully read CSV file
+2026-03-10 12:56:51,674 - INFO - Data shape: 2316 rows x 12 columns
+2026-03-10 12:56:51,675 - INFO - Automatically detected gene column: 'Accession'
+2026-03-10 12:56:51,675 - INFO - All required columns found: ['p_value', 'Log2FoldChange']
+2026-03-10 12:56:51,676 - INFO - Calculated -log10(p-value)
+2026-03-10 12:56:51,680 - INFO - Gene categorization complete
+2026-03-10 12:56:52,106 - INFO - Volcano plot created successfully
+2026-03-10 12:56:52,638 - INFO - Plot saved: volcano_plots/condition_5_volcano_plot.png
+2026-03-10 12:56:52,642 - INFO - Gene list saved: volcano_plots/condition_5_gene_list.txt
+2026-03-10 12:56:52,642 - INFO - 
+Summary Statistics:
+2026-03-10 12:56:52,642 - INFO -   Total genes: 2316
+2026-03-10 12:56:52,643 - INFO -   Upregulated genes: 5 (0.2%)
+2026-03-10 12:56:52,643 - INFO -   Downregulated genes: 4 (0.2%)
+2026-03-10 12:56:52,643 - INFO -   Not significant: 2307 (99.6%)
+2026-03-10 12:56:52,643 - INFO - 
+Fold Change Statistics:
+2026-03-10 12:56:52,644 - INFO -   Mean Log2FC: 0.009
+2026-03-10 12:56:52,644 - INFO -   Median Log2FC: 0.004
+2026-03-10 12:56:52,646 - INFO -   Min Log2FC: -2.589
+2026-03-10 12:56:52,646 - INFO -   Max Log2FC: 5.850
+2026-03-10 12:56:52,646 - INFO - 
+P-value Statistics:
+2026-03-10 12:56:52,647 - INFO -   Mean -log10(p): 0.441
+2026-03-10 12:56:52,647 - INFO -   Median -log10(p): 0.311
+2026-03-10 12:56:52,648 - INFO -   Max -log10(p): 5.064
+2026-03-10 12:56:52,650 - INFO - 
+======================================================================
+2026-03-10 12:56:52,651 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_6.csv
+2026-03-10 12:56:52,651 - INFO - ======================================================================
+2026-03-10 12:56:52,773 - INFO - Successfully read CSV file
+2026-03-10 12:56:52,773 - INFO - Data shape: 2272 rows x 12 columns
+2026-03-10 12:56:52,773 - INFO - Automatically detected gene column: 'Accession'
+2026-03-10 12:56:52,773 - INFO - All required columns found: ['p_value', 'Log2FoldChange']
+2026-03-10 12:56:52,773 - INFO - Calculated -log10(p-value)
+2026-03-10 12:56:52,778 - INFO - Gene categorization complete
+2026-03-10 12:56:53,068 - INFO - Volcano plot created successfully
+2026-03-10 12:56:53,600 - INFO - Plot saved: volcano_plots/condition_6_volcano_plot.png
+2026-03-10 12:56:53,604 - INFO - Gene list saved: volcano_plots/condition_6_gene_list.txt
+2026-03-10 12:56:53,604 - INFO - 
+Summary Statistics:
+2026-03-10 12:56:53,605 - INFO -   Total genes: 2272
+2026-03-10 12:56:53,605 - INFO -   Upregulated genes: 147 (6.5%)
+2026-03-10 12:56:53,605 - INFO -   Downregulated genes: 100 (4.4%)
+2026-03-10 12:56:53,605 - INFO -   Not significant: 2025 (89.1%)
+2026-03-10 12:56:53,605 - INFO - 
+Fold Change Statistics:
+2026-03-10 12:56:53,606 - INFO -   Mean Log2FC: 0.109
+2026-03-10 12:56:53,607 - INFO -   Median Log2FC: 0.072
+2026-03-10 12:56:53,607 - INFO -   Min Log2FC: -9.097
+2026-03-10 12:56:53,608 - INFO -   Max Log2FC: 9.725
+2026-03-10 12:56:53,608 - INFO - 
+P-value Statistics:
+2026-03-10 12:56:53,608 - INFO -   Mean -log10(p): 1.261
+2026-03-10 12:56:53,608 - INFO -   Median -log10(p): 0.623
+2026-03-10 12:56:53,609 - INFO -   Max -log10(p): 9.898
+2026-03-10 12:56:53,612 - INFO - 
+======================================================================
+2026-03-10 12:56:53,613 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_7.csv
+2026-03-10 12:56:53,613 - INFO - ======================================================================
+2026-03-10 12:56:53,741 - INFO - Successfully read CSV file
+2026-03-10 12:56:53,741 - INFO - Data shape: 2331 rows x 12 columns
+2026-03-10 12:56:53,742 - INFO - Automatically detected gene column: 'Accession'
+2026-03-10 12:56:53,742 - INFO - All required columns found: ['p_value', 'Log2FoldChange']
+2026-03-10 12:56:53,743 - INFO - Calculated -log10(p-value)
+2026-03-10 12:56:53,747 - INFO - Gene categorization complete
+2026-03-10 12:56:54,133 - INFO - Volcano plot created successfully
+2026-03-10 12:56:54,786 - INFO - Plot saved: volcano_plots/condition_7_volcano_plot.png
+2026-03-10 12:56:54,791 - INFO - Gene list saved: volcano_plots/condition_7_gene_list.txt
+2026-03-10 12:56:54,791 - INFO - 
+Summary Statistics:
+2026-03-10 12:56:54,791 - INFO -   Total genes: 2331
+2026-03-10 12:56:54,792 - INFO -   Upregulated genes: 9 (0.4%)
+2026-03-10 12:56:54,792 - INFO -   Downregulated genes: 6 (0.3%)
+2026-03-10 12:56:54,792 - INFO -   Not significant: 2316 (99.4%)
+2026-03-10 12:56:54,792 - INFO - 
+Fold Change Statistics:
+2026-03-10 12:56:54,793 - INFO -   Mean Log2FC: 0.022
+2026-03-10 12:56:54,793 - INFO -   Median Log2FC: 0.017
+2026-03-10 12:56:54,794 - INFO -   Min Log2FC: -6.440
+2026-03-10 12:56:54,794 - INFO -   Max Log2FC: 7.084
+2026-03-10 12:56:54,795 - INFO - 
+P-value Statistics:
+2026-03-10 12:56:54,795 - INFO -   Mean -log10(p): 0.447
+2026-03-10 12:56:54,796 - INFO -   Median -log10(p): 0.300
+2026-03-10 12:56:54,798 - INFO -   Max -log10(p): 6.788
+2026-03-10 12:56:54,801 - INFO - 
+======================================================================
+2026-03-10 12:56:54,801 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_8.csv
+2026-03-10 12:56:54,801 - INFO - ======================================================================
+2026-03-10 12:56:54,816 - INFO - Successfully read CSV file
+2026-03-10 12:56:54,816 - INFO - Data shape: 2219 rows x 12 columns
+2026-03-10 12:56:54,817 - INFO - Automatically detected gene column: 'Accession'
+2026-03-10 12:56:54,817 - INFO - All required columns found: ['p_value', 'Log2FoldChange']
+2026-03-10 12:56:54,819 - INFO - Calculated -log10(p-value)
+2026-03-10 12:56:54,826 - INFO - Gene categorization complete
+2026-03-10 12:56:55,209 - INFO - Volcano plot created successfully
+2026-03-10 12:56:55,798 - INFO - Plot saved: volcano_plots/condition_8_volcano_plot.png
+2026-03-10 12:56:55,804 - INFO - Gene list saved: volcano_plots/condition_8_gene_list.txt
+2026-03-10 12:56:55,804 - INFO - 
+Summary Statistics:
+2026-03-10 12:56:55,805 - INFO -   Total genes: 2219
+2026-03-10 12:56:55,805 - INFO -   Upregulated genes: 265 (11.9%)
+2026-03-10 12:56:55,805 - INFO -   Downregulated genes: 137 (6.2%)
+2026-03-10 12:56:55,805 - INFO -   Not significant: 1817 (81.9%)
+2026-03-10 12:56:55,805 - INFO - 
+Fold Change Statistics:
+2026-03-10 12:56:55,806 - INFO -   Mean Log2FC: 0.219
+2026-03-10 12:56:55,806 - INFO -   Median Log2FC: 0.101
+2026-03-10 12:56:55,807 - INFO -   Min Log2FC: -8.746
+2026-03-10 12:56:55,807 - INFO -   Max Log2FC: 10.982
+2026-03-10 12:56:55,808 - INFO - 
+P-value Statistics:
+2026-03-10 12:56:55,808 - INFO -   Mean -log10(p): 1.902
+2026-03-10 12:56:55,808 - INFO -   Median -log10(p): 1.155
+2026-03-10 12:56:55,809 - INFO -   Max -log10(p): 10.838
+2026-03-10 12:56:55,813 - INFO - 
+======================================================================
+2026-03-10 12:56:55,813 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_9.csv
+2026-03-10 12:56:55,814 - INFO - ======================================================================
+2026-03-10 12:56:55,826 - INFO - Successfully read CSV file
+2026-03-10 12:56:55,826 - INFO - Data shape: 2386 rows x 12 columns
+2026-03-10 12:56:55,827 - INFO - Automatically detected gene column: 'Accession'
+2026-03-10 12:56:55,827 - INFO - All required columns found: ['p_value', 'Log2FoldChange']
+2026-03-10 12:56:55,828 - INFO - Calculated -log10(p-value)
+2026-03-10 12:56:55,833 - INFO - Gene categorization complete
+2026-03-10 12:56:56,227 - INFO - Volcano plot created successfully
+2026-03-10 12:56:57,439 - INFO - Plot saved: volcano_plots/condition_9_volcano_plot.png
+2026-03-10 12:56:57,445 - INFO - Gene list saved: volcano_plots/condition_9_gene_list.txt
+2026-03-10 12:56:57,446 - INFO - 
+Summary Statistics:
+2026-03-10 12:56:57,446 - INFO -   Total genes: 2386
+2026-03-10 12:56:57,446 - INFO -   Upregulated genes: 7 (0.3%)
+2026-03-10 12:56:57,448 - INFO -   Downregulated genes: 8 (0.3%)
+2026-03-10 12:56:57,448 - INFO -   Not significant: 2371 (99.4%)
+2026-03-10 12:56:57,448 - INFO - 
+Fold Change Statistics:
+2026-03-10 12:56:57,448 - INFO -   Mean Log2FC: 0.044
+2026-03-10 12:56:57,449 - INFO -   Median Log2FC: 0.049
+2026-03-10 12:56:57,450 - INFO -   Min Log2FC: -5.337
+2026-03-10 12:56:57,450 - INFO -   Max Log2FC: 4.650
+2026-03-10 12:56:57,451 - INFO - 
+P-value Statistics:
+2026-03-10 12:56:57,451 - INFO -   Mean -log10(p): 0.515
+2026-03-10 12:56:57,451 - INFO -   Median -log10(p): 0.361
+2026-03-10 12:56:57,453 - INFO -   Max -log10(p): 5.897
+2026-03-10 12:56:57,460 - INFO - 
+======================================================================
+2026-03-10 12:56:57,460 - INFO - Processing file: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\10_03_2026\condition_run_summary.csv
+2026-03-10 12:56:57,460 - INFO - ======================================================================
+2026-03-10 12:56:57,463 - INFO - Successfully read CSV file
+2026-03-10 12:56:57,464 - INFO - Data shape: 12 rows x 3 columns
+2026-03-10 12:56:57,465 - WARNING - Could not automatically detect gene column
+2026-03-10 12:56:57,465 - INFO - 
+Available columns in CSV file:
+2026-03-10 12:56:57,465 - INFO -   - row_number
+2026-03-10 12:56:57,466 - INFO -   - output_file
+2026-03-10 12:56:57,466 - INFO -   - proteins_analyzed
+2026-03-10 12:56:57,466 - ERROR - Gene column not found
+2026-03-10 12:56:57,466 - INFO - 
+======================================================================
+2026-03-10 12:56:57,466 - INFO - FINAL SUMMARY
+2026-03-10 12:56:57,468 - INFO - ======================================================================
+2026-03-10 12:56:57,468 - INFO - Total files processed: 13
+2026-03-10 12:56:57,468 - INFO - Successfully processed: 12
+2026-03-10 12:56:57,469 - INFO - Failed: 1
+2026-03-10 12:56:57,469 - INFO - Run log file: volcano_plots\volcano_plot_log_20260310_125642.log
+2026-03-10 12:56:57,469 - INFO - Summary log file: volcano_plots\volcano_log.txt
+2026-03-10 12:56:57,470 - INFO - ======================================================================
+2026-03-10 12:56:57,470 - INFO - Script completed successfully
+2026-03-10 12:56:57,470 - INFO - ======================================================================
+2026-03-10 12:56:57,473 - ERROR - Error writing to summary file: 'charmap' codec can't encode character '\u2713' in position 0: character maps to <undefined>

@@ -1,0 +1,13 @@
+row_number,output_file,proteins_analyzed
+1,10_03_2026\condition_1.csv,2108
+2,10_03_2026\condition_2.csv,2080
+3,10_03_2026\condition_3.csv,2128
+4,10_03_2026\condition_4.csv,2337
+5,10_03_2026\condition_5.csv,2316
+6,10_03_2026\condition_6.csv,2272
+7,10_03_2026\condition_7.csv,2331
+8,10_03_2026\condition_8.csv,2219
+9,10_03_2026\condition_9.csv,2386
+10,10_03_2026\condition_10.csv,2164
+11,10_03_2026\condition_11.csv,2101
+12,10_03_2026\condition_12.csv,2162

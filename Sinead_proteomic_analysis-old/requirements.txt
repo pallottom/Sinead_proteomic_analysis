@@ -1,0 +1,15 @@
+pandas
+ipykernel
+openpyxl
+seaborn
+matplotlib
+scipy
+statsmodels
+matplotlib 
+matplotlib-venn
+goatools==0.5.9
+bioservices
+uniprot
+numpy==1.26.4
+uniprot-id-mapper
+wheel

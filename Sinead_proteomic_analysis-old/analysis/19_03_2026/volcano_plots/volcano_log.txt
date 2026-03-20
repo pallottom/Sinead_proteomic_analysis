@@ -1,0 +1,12 @@
+
+======================================================================
+RUN SUMMARY - 20260319_131508
+======================================================================
+Timestamp: 2026-03-19 13:15:17
+Folder: C:\Users\pallottom\Documents\Projects\Sinead\Sinead_proteomic_analysis-main\analysis\19_03_2026
+Total files found: 12
+Successfully processed: 12
+Failed: 0
+
+File Processing Details:
+----------------------------------------------------------------------

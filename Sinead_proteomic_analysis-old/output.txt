@@ -1,0 +1,456 @@
+column name: Abundances (Normalized): F4: Sample, Contra, AAV12__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F6: Sample, Contra, AAV12__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F8: Sample, Contra, AAV12__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F10: Sample, Contra, AAV12__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F11: Sample, Contra, AAV12__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F1: Sample, Contra, AAV24__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F13: Sample, Contra, AAV24__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F15: Sample, Contra, AAV24__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F17: Sample, Contra, AAV24__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F19: Sample, Contra, AAV24__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F2: Sample, Ipsi, AAV12__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F3: Sample, Ipsi, AAV12__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F5: Sample, Ipsi, AAV12__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F7: Sample, Ipsi, AAV12__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F9: Sample, Ipsi, AAV12__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F12: Sample, Ipsi, AAV24__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F14: Sample, Ipsi, AAV24__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F16: Sample, Ipsi, AAV24__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F18: Sample, Ipsi, AAV24__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F20: Sample, Ipsi, AAV24__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV12_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F2: Sample, 4 weeks, BR1__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV4_contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F3: Sample, 4 weeks, BR2__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV4_contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F4: Sample, 4 weeks, BR3__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV4_contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F5: Sample, 4 weeks, BR4__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV4_contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F6: Sample, 4 weeks, BR5__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV4_contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F1: Sample, 24 weeks, BR1__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV4_contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F7: Sample, 24 weeks, BR2__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV4_contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F8: Sample, 24 weeks, BR3__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV4_contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F9: Sample, 24 weeks, BR4__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV4_contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F10: Sample, 24 weeks, BR5__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_AAV24-vs-AAV4_contra_abundances.xlsx
+area: contra
+treatment: AAV
+weeks: 24
+column name: Abundances (Normalized): F3: Sample, Contra, BR1, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F5: Sample, Contra, BR2, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F7: Sample, Contra, BR3, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F9: Sample, Contra, BR4, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F1: Sample, Contra, BR1, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F11: Sample, Contra, BR2, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F13: Sample, Contra, BR3, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F15: Sample, Contra, BR4, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F19: Sample, Contra, BR1, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F21: Sample, Contra, BR2, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F23: Sample, Contra, BR3, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F25: Sample, Contra, BR4, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F17: Sample, Contra, BR1, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F27: Sample, Contra, BR2, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F29: Sample, Contra, BR3, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F31: Sample, Contra, BR4, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: contra
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F2: Sample, Ipsi, BR1, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F4: Sample, Ipsi, BR2, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F6: Sample, Ipsi, BR3, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F8: Sample, Ipsi, BR4, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F10: Sample, Ipsi, BR1, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F12: Sample, Ipsi, BR2, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F14: Sample, Ipsi, BR3, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F16: Sample, Ipsi, BR4, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F18: Sample, Ipsi, BR1, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F20: Sample, Ipsi, BR2, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F22: Sample, Ipsi, BR3, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F24: Sample, Ipsi, BR4, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F26: Sample, Ipsi, BR1, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F28: Sample, Ipsi, BR2, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F30: Sample, Ipsi, BR3, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F32: Sample, Ipsi, BR4, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_AGDiMonte_LFQ_95min_PBS-vs-Naive_4_12wks_ipsi-contra_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F3: Sample, BR1, AAV-a-Syn, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F4: Sample, BR2, AAV-a-Syn, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F5: Sample, BR3, AAV-a-Syn, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F6: Sample, BR4, AAV-a-Syn, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F7: Sample, BR5, AAV-a-Syn, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F2: Sample, BR1, AAV-a-Syn, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F8: Sample, BR2, AAV-a-Syn, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F9: Sample, BR3, AAV-a-Syn, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F10: Sample, BR4, AAV-a-Syn, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F11: Sample, BR5, AAV-a-Syn, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F12: Sample, BR1, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F13: Sample, BR2, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F14: Sample, BR3, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F15: Sample, BR4, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F16: Sample, BR1, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F17: Sample, BR2, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F18: Sample, BR3, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F19: Sample, BR4, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F20: Sample, BR1, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F21: Sample, BR2, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F22: Sample, BR3, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F23: Sample, BR4, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F1: Sample, BR1, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F24: Sample, BR2, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F25: Sample, BR3, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F26: Sample, BR4, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV12-vs-PBS12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F3: Sample, BR1, AAV-a-Syn, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F4: Sample, BR2, AAV-a-Syn, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F5: Sample, BR3, AAV-a-Syn, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F6: Sample, BR4, AAV-a-Syn, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F7: Sample, BR5, AAV-a-Syn, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 4
+column name: Abundances (Normalized): F2: Sample, BR1, AAV-a-Syn, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F8: Sample, BR2, AAV-a-Syn, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F9: Sample, BR3, AAV-a-Syn, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F10: Sample, BR4, AAV-a-Syn, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F11: Sample, BR5, AAV-a-Syn, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: AAV
+weeks: 12
+column name: Abundances (Normalized): F12: Sample, BR1, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F13: Sample, BR2, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F14: Sample, BR3, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F15: Sample, BR4, Naive, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 4
+column name: Abundances (Normalized): F16: Sample, BR1, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F17: Sample, BR2, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F18: Sample, BR3, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F19: Sample, BR4, Naive, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: Naive
+weeks: 12
+column name: Abundances (Normalized): F20: Sample, BR1, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F21: Sample, BR2, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F22: Sample, BR3, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F23: Sample, BR4, PBS, 4 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 4
+column name: Abundances (Normalized): F1: Sample, BR1, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F24: Sample, BR2, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F25: Sample, BR3, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 12
+column name: Abundances (Normalized): F26: Sample, BR4, PBS, 12 weeks__Oct162023_Ms-SN_Sinead_LFQ_2e_95min_AAV_Naive_PBS_4_12_ipsi_abundances.xlsx
+area: ipsi
+treatment: PBS
+weeks: 12
